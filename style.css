@@ -47,8 +47,8 @@ ul{
 }
 .like-button{
     color:#89cabd;
-    background-color:gray;
-    border:2px solid #e2f4f5;
+    background-color:steelblue;
+    border:2px solid navy;
     border-radius:20px;
     font-size:20px;
     cursor:pointer;
@@ -60,4 +60,35 @@ ul{
 }
 .likes {
     margin:6px;
+    color:coral;
+    background-color:aquamarine;
+    font-size:20px;
+    width:60px;
+    border-radius:20px
+} 
+.quiz-container {
+    background-color:goldenrod;
+    padding:20px;
+    color:cornflowerblue;
+    border-radius:20px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow:0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.quiz-button {
+    display:flex;
+    justify-content: center;
+    gap:12px;
+    margin-top:12px;
+}
+.quiz {
+    background-color:ghostwhite;
+    color:steelblue;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer; 
+}
+.quiz:hover {
+    box-shadow:0 10px 20px rgba(0, 0, 0, 0.2);
+    transform:translateY(-5px);
 }

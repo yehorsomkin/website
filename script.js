@@ -25,3 +25,37 @@ const buttonD = document.getElementById('buttonD')
 buttonD.addEventListener('click' , function(){
     sikes = sikes + 1
  likeP.innerText = sikes})
+
+ function checkAnswer(number) {
+    const answer = document.getElementById('answer')
+    if(number===8) {
+    answer.innerText = "correct"
+    answer.style.color="green"
+    }
+    else {
+         answer.innerText = "incorrect"
+    answer.style.color="crimson"
+    }
+ }
+  function checkBnswer(number) {
+    const bnswer = document.getElementById('bnswer')
+    if(number===0) {
+    bnswer.innerText = "correct"
+    bnswer.style.color="green"
+    }
+    else {
+         bnswer.innerText = "incorrect"
+    bnswer.style.color="crimson"
+    }
+  }
+    function checkCnswer(number) {
+    const cnswer = document.getElementById('cnswer')
+    if(number===5) {
+    cnswer.innerText = "correct"
+    cnswer.style.color="green"
+    }
+    else {
+         cnswer.innerText = "incorrect"
+    cnswer.style.color="crimson"
+    }
+  }
